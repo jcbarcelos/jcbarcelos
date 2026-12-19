@@ -23,11 +23,17 @@ Meu foco está no desenvolvimento de aplicações, soluções SaaS, automação 
 • 💻 Desenvolvedor de aplicações e soluções SaaS.
 
 • ☁️ Estudando AWS e Cibersegurança.
+
 • 🐍 Desenvolvimento com Python.
+
 • 📱 Desenvolvimento de aplicações com Flutter e Dart.
+
 • 🐧 Experiência prática com Linux e ambientes Ubuntu.
+
 • 🗄️ Desenvolvimento utilizando Supabase e PostgreSQL.
+
 • 🤖 Interesse em Inteligência Artificial, automação e tecnologias open source.
+
 • 📚 Sempre aprendendo e desenvolvendo novos projetos.
 
 ---
