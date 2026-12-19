@@ -58,17 +58,6 @@ Meu foco está no desenvolvimento de aplicações, soluções SaaS, automação 
 
 ---
 
-## 🚀 Projetos em destaque
-
-### Barber SaaS
-Plataforma de gestão de barbearias
-
-**Tecnologias:** Flutter, Dart, Supabase
-
-🔗 Repositório: [Adicionar link]
-
----
-
 ## 📚 Atualmente estudando
 - Flutter avançado
 - Arquitetura de software
