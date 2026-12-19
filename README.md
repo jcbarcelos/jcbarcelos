@@ -86,28 +86,6 @@ Plataforma de gestão de barbearias
 - Backend: Supabase, Java, Nodejs,
 - Banco de dados: PostgreSQL
 - Frontend: Angular
-
----
-## 📊 Estatísticas do GitHub
-
-<img height="170" src="[https://github-readme-stats.vercel.app/api?username=jcbarcelos&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=jcbarcelos\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics">  
-<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jcbarcelos&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jcbarcelos\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages">
-
----
-
-### 🏆 Conquistas no GitHub
-
-
-<img src="[https://github-profile-trophy.vercel.app/?username=jcbarcelos&theme=tokyonight&no-frame=true&row=1](https://github-profile-trophy.vercel.app/?username=jcbarcelos\&theme=tokyonight\&no-frame=true\&row=1)" alt="GitHub Trophies">
-
-
----
-
-### 📈 Atividade de Contribuições
-
-<img src="[https://github-readme-activity-graph.vercel.app/graph?username=jcbarcelos&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=jcbarcelos\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Activity">
-
-
 ---
 
 ## 💡 Minha Filosofia
@@ -121,11 +99,8 @@ Plataforma de gestão de barbearias
 **Júlio César** — Desenvolvedor de Software
 
 [GitHub](https://github.com/jcbarcelos)
+
 [LinkedIn](https://www.linkedin.com/in/j%C3%BAlio-c%C3%A9sar-b7182321/)
-
----
-
-<img src="https://komarev.com/ghpvc/?username=jcbarcelos&label=Profile%20Views&color=6366f1&style=flat">
 
 ---
 
