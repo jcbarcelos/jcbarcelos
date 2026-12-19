@@ -21,6 +21,7 @@ Olá! Sou Júlio César, desenvolvedor apaixonado por tecnologia, programação 
 Meu foco está no desenvolvimento de aplicações, soluções SaaS, automação e exploração de novas tecnologias.
 
 • 💻 Desenvolvedor de aplicações e soluções SaaS.
+
 • ☁️ Estudando AWS e Cibersegurança.
 • 🐍 Desenvolvimento com Python.
 • 📱 Desenvolvimento de aplicações com Flutter e Dart.
